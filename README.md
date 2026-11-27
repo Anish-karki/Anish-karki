@@ -38,11 +38,6 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Anish-karki&show_icons=true&hide_border=true&bg_color=08041A&title_color=FFC857&icon_color=5EF2FF&text_color=B9B4D6" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anish-karki&layout=compact&hide_border=true&bg_color=08041A&title_color=FFC857&text_color=B9B4D6" />
-
-<br/><br/>
-
 [![Kaggle](https://img.shields.io/badge/Kaggle-0A0F2C?style=for-the-badge&logo=kaggle&logoColor=5EF2FF)](https://www.kaggle.com/anishkarki8)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-0A0F2C?style=for-the-badge&logo=huggingface&logoColor=FFC857)](https://huggingface.co/Anishkarki)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0F2C?style=for-the-badge&logo=linkedin&logoColor=5EF2FF)](https://www.linkedin.com/in/anishkarki8/)
